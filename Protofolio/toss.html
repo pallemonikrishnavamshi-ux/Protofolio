@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toss Game</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .game {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px gray;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        #result {
+            font-size: 22px;
+            margin-top: 20px;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="game">
+    <h1>Toss Game</h1>
+    <p>Click the button to toss</p>
+
+    <button onclick="toss()">Toss Coin</button>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function toss() {
+        let random = Math.floor(Math.random() * 2);
+
+        if (random === 0) {
+            document.getElementById("result").innerHTML = "Result: HEADS 🪙";
+        } else {
+            document.getElementById("result").innerHTML = "Result: TAILS 🪙";
+        }
+    }
+</script>
+
+</body>
+</html>

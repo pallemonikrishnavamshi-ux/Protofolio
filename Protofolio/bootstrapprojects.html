@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ===== Projects Section ===== */
+#projects {
+    margin-top: 40px;
+    text-align: center;
+}
+
+#projects h2 {
+    margin-bottom: 25px;
+    color: #22d3ee;
+} 
+
+/* Projects Grid */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Project Card */
+.project-card {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #374151;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.project-card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.project-card a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 18px;
+    background: #7c3aed;
+    color: white;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Hover */
+.project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    background: #374151;
+}
+
+.project-card a:hover {
+    background: #22d3ee;
+    color: #0f172a;
+}
+    </style>
+</head>
+<body>
+   <!-- PROJECTS -->
+<div id="projects" class="box">
+  <h2>Bootstrap Project</h2>
+
+  <div class="projects">
+
+    <div class="project-card">
+      <h3>Bootstrap</h3>
+      <a href="boot.html" target="_blank">View Project</a>
+    </div>
+
+    
+  </div>
+</div>
+</body>
+</html>

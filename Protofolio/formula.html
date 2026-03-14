@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature and Weight Conversion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+}
+.main-title {
+    color: white;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.card h2 {
+    color: #5a67d8; 
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #5a67d8; 
+    display: inline-block;
+    width: 100%;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+.formula-box {
+    background-color: #ebf4ff; 
+    padding: 15px;
+    border-radius: 6px;
+    font-family: monospace; 
+    font-weight: bold;
+    color: #2d3748;
+}
+
+footer {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr; 
+    }
+    
+    .main-title {
+        font-size: 1.5rem;
+    }
+}
+</style>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Temperature and Weight Conversion</h1>
+
+        <div class="grid-container">
+            
+            <div class="card">
+                <h2>Celsius to Fahrenheit Conversion</h2>
+                <p>The formula to convert Celsius to Fahrenheit is:</p>
+                <div class="formula-box">
+                    F = (C * 9/5) + 32
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Fahrenheit to Celsius Conversion</h2>
+                <p>The formula to convert Fahrenheit to Celsius is:</p>
+                <div class="formula-box">
+                    C = (F - 32) * 5/9
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Kilograms to Pounds Conversion</h2>
+                <p>The formula to convert Kilograms to Pounds is:</p>
+                <div class="formula-box">
+                    lbs = kg * 2.20462
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Pounds to Kilograms Conversion</h2>
+                <p>The formula to convert Pounds to Kilograms is:</p>
+                <div class="formula-box">
+                    kg = lbs ÷ 2.20462
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            &copy; 2026 Krishnavamshi
+        </footer>
+    </div>
+
+</body>
+</html>

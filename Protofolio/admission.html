@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admission Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <style>
+        form{
+    width: 600px;
+    margin:auto;
+    background-color: bisque;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 5px 5px 15px green;
+}
+h2{
+    text-align: center;
+    color: #003366;
+}
+body{
+    font-family: Roboto;
+    background-color: azure;
+}
+input,select,textarea{
+    width: 96%;
+    margin: 5px;
+    padding: 8px;
+}
+label{
+    font-family: bold;
+}
+input[type=radio],
+        input[type=checkbox] {
+         width: auto;
+  } 
+    </style>
+    <body>
+        <form>
+            <h2>Student Admission</h2>
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label>Full Name</label>
+                <input type="text"required autofocus placeholder="Enter full Name" >
+
+                <label>Email</label>
+                <input type="email" reqiured placeholder="Enter email">
+
+                <label>Password</label>
+                <input type="password" min="6 " required placeholder="Enter password">
+
+                <label>Mobile Number</label>
+                <input type="tel" pattern="[0-9]{10}" required placeholder="Enter mobile number">
+                
+                <label>Date of Birth</label>
+                <input type="date" >
+
+                <label>Age</label>
+                <input type="number" min="17" max="60" required placeholder="Age">
+
+            </fieldset>
+            <fieldset>
+                <legend>Academic Details</legend>
+                
+                <select required>
+                    <option name="">select 1</option>
+                    <option >B.tech</option>
+                    <option >BCA</option>
+                    <option >M.tech</option>
+                    <option >MBA</option>
+                    <option >Arts & Sciences</option>
+                </select>
+
+                <label>Branch</label>
+                <input type="text" list="branches">
+                <datalist id="branches">
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>AI&DS</option>
+                </datalist>
+                <label>Percentage</label>
+                    <input type="range" min="35" max="100">
+            
+             </fieldset>
+             <fieldset>
+                <legend>Preferences</legend>
+                <label>Gender</label>
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Female
+
+                <br>
+                <label>Languages Known</label>
+                <input type="checkbox">Telugu
+                <input type="checkbox">Hindi
+                <input type="checkbox">English
+
+                <br>
+                <label>Submit Documents</label>
+                <input type="file">
+                
+                <label>Feedback</label>
+                <textarea rows="5"></textarea>
+             </fieldset>
+             <button>Submit</button>
+             <button>Cancel</button>
+        </form>
+    </body>
+</html>
